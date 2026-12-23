@@ -8,9 +8,9 @@
 ### 💻 Tech 
 -----------------
 
-- <small>**Languages**: Python, Java, C/C++, C#, TypeScript, JavaScript, HTML, CSS<small>
+- <small>**Languages**: Python, JavaScript/TypeScript, C++, Java, SQL, MATLAB, R, HTML/CSS, Scheme<small>
 
-- <small>**Tools**: Git, GitHub<small>
+- <small>**Tools**: React, Node.js, Next.js, Docker, AWS, PostgreSQL, MongoDB, Firebase, TensorFlow, PyTorch, Linux, Git, Unity, Figma<small>
 
 ### 🌱 Interests
 -----------------
