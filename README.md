@@ -1,7 +1,7 @@
 
 ### B.A. Computer Science & Linguistics @ UCLA
 ----------------
-<small>👋 Hello! I'm Ananya, a freshman studying Computer Science at UCLA.<small>
+<small>👋 Hello! I'm Ananya, a freshman studying CS & Ling at UCLA.<small>
 
 <small>💌 I build at the intersection of AI, software engineering, language, and human centered technology.<small>
 
