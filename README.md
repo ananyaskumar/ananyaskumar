@@ -1,5 +1,5 @@
 
-### B.S. Computer Science @ UCLA
+### B.A. Computer Science & Linguistics @ UCLA
 ----------------
 <small>👋 Hello! I'm Ananya, a freshman studying Computer Science at UCLA.<small>
 
